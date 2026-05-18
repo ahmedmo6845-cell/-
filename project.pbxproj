@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* HesabatiiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* HesabatiiApp.swift */; };
+		A10000000000000000000002 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* AppTheme.swift */; };
+		A10000000000000000000003 /* TransactionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* TransactionType.swift */; };
+		A10000000000000000000004 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* Category.swift */; };
+		A10000000000000000000005 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* Transaction.swift */; };
+		A10000000000000000000006 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* User.swift */; };
+		A10000000000000000000007 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* PersistenceController.swift */; };
+		A10000000000000000000008 /* Hesabatii.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* Hesabatii.xcdatamodeld */; };
+		A10000000000000000000009 /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* MockDataService.swift */; };
+		A1000000000000000000000A /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* DataStore.swift */; };
+		A1000000000000000000000B /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* Formatters.swift */; };
+		A1000000000000000000000C /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* AuthViewModel.swift */; };
+		A1000000000000000000000D /* TransactionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* TransactionViewModel.swift */; };
+		A1000000000000000000000E /* ReportsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* ReportsViewModel.swift */; };
+		A1000000000000000000000F /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* SettingsViewModel.swift */; };
+		A10000000000000000000010 /* CategoriesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* CategoriesViewModel.swift */; };
+		A10000000000000000000011 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* PrimaryButton.swift */; };
+		A10000000000000000000012 /* AppTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* AppTextField.swift */; };
+		A10000000000000000000013 /* ScreenHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* ScreenHeader.swift */; };
+		A10000000000000000000014 /* BalanceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* BalanceCardView.swift */; };
+		A10000000000000000000015 /* SummaryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* SummaryCardView.swift */; };
+		A10000000000000000000016 /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* TransactionRowView.swift */; };
+		A10000000000000000000017 /* FormRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* FormRowView.swift */; };
+		A10000000000000000000018 /* TypeSegmentControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* TypeSegmentControl.swift */; };
+		A10000000000000000000019 /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* CustomTabBar.swift */; };
+		A1000000000000000000001A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001A /* RootView.swift */; };
+		A1000000000000000000001B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* LoginView.swift */; };
+		A1000000000000000000001C /* MainTabContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001C /* MainTabContainer.swift */; };
+		A1000000000000000000001D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001D /* HomeView.swift */; };
+		A1000000000000000000001E /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* AddTransactionView.swift */; };
+		A1000000000000000000001F /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001F /* HistoryView.swift */; };
+		A10000000000000000000020 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* ReportsView.swift */; };
+		A10000000000000000000021 /* CategoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* CategoriesView.swift */; };
+		A10000000000000000000022 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* SettingsView.swift */; };
+		A10000000000000000000023 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C10000000000000000000001 /* Hesabatii.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hesabatii.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000001 /* HesabatiiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HesabatiiApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* TransactionType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionType.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* Hesabatii.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Hesabatii.xcdatamodeld; sourceTree = "<group>"; };
+		B10000000000000000000009 /* MockDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		B1000000000000000000000C /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000000D /* TransactionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000000E /* ReportsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsViewModel.swift; sourceTree = "<group>"; };
+		B1000000000000000000000F /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000010 /* CategoriesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesViewModel.swift; sourceTree = "<group>"; };
+		B10000000000000000000011 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* AppTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTextField.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* ScreenHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenHeader.swift; sourceTree = "<group>"; };
+		B10000000000000000000014 /* BalanceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceCardView.swift; sourceTree = "<group>"; };
+		B10000000000000000000015 /* SummaryCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryCardView.swift; sourceTree = "<group>"; };
+		B10000000000000000000016 /* TransactionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRowView.swift; sourceTree = "<group>"; };
+		B10000000000000000000017 /* FormRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormRowView.swift; sourceTree = "<group>"; };
+		B10000000000000000000018 /* TypeSegmentControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypeSegmentControl.swift; sourceTree = "<group>"; };
+		B10000000000000000000019 /* CustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBar.swift; sourceTree = "<group>"; };
+		B1000000000000000000001A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001B /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001C /* MainTabContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabContainer.swift; sourceTree = "<group>"; };
+		B1000000000000000000001D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001E /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		B1000000000000000000001F /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000021 /* CategoriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesView.swift; sourceTree = "<group>"; };
+		B10000000000000000000022 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B10000000000000000000023 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000024 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000002 /* Hesabatii */,
+				E10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10000000000000000000002 /* Hesabatii */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* HesabatiiApp.swift */,
+				B10000000000000000000024 /* Info.plist */,
+				E10000000000000000000004 /* Theme */,
+				E10000000000000000000005 /* Models */,
+				E10000000000000000000006 /* Persistence */,
+				E10000000000000000000007 /* Services */,
+				E10000000000000000000008 /* Utilities */,
+				E10000000000000000000009 /* ViewModels */,
+				E1000000000000000000000A /* Components */,
+				E1000000000000000000000B /* Views */,
+				E1000000000000000000000C /* Resources */,
+			);
+			path = Hesabatii;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* Hesabatii.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000004 /* Theme */ = {
+			isa = PBXGroup;
+			children = ( B10000000000000000000002 /* AppTheme.swift */, );
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000003 /* TransactionType.swift */,
+				B10000000000000000000004 /* Category.swift */,
+				B10000000000000000000005 /* Transaction.swift */,
+				B10000000000000000000006 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000006 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000007 /* PersistenceController.swift */,
+				B10000000000000000000008 /* Hesabatii.xcdatamodeld */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000009 /* MockDataService.swift */,
+				B1000000000000000000000A /* DataStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000008 /* Utilities */ = {
+			isa = PBXGroup;
+			children = ( B1000000000000000000000B /* Formatters.swift */, );
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000009 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000C /* AuthViewModel.swift */,
+				B1000000000000000000000D /* TransactionViewModel.swift */,
+				B1000000000000000000000E /* ReportsViewModel.swift */,
+				B1000000000000000000000F /* SettingsViewModel.swift */,
+				B10000000000000000000010 /* CategoriesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000011 /* PrimaryButton.swift */,
+				B10000000000000000000012 /* AppTextField.swift */,
+				B10000000000000000000013 /* ScreenHeader.swift */,
+				B10000000000000000000014 /* BalanceCardView.swift */,
+				B10000000000000000000015 /* SummaryCardView.swift */,
+				B10000000000000000000016 /* TransactionRowView.swift */,
+				B10000000000000000000017 /* FormRowView.swift */,
+				B10000000000000000000018 /* TypeSegmentControl.swift */,
+				B10000000000000000000019 /* CustomTabBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000001A /* RootView.swift */,
+				B1000000000000000000001B /* LoginView.swift */,
+				B1000000000000000000001C /* MainTabContainer.swift */,
+				B1000000000000000000001D /* HomeView.swift */,
+				B1000000000000000000001E /* AddTransactionView.swift */,
+				B1000000000000000000001F /* HistoryView.swift */,
+				B10000000000000000000020 /* ReportsView.swift */,
+				B10000000000000000000021 /* CategoriesView.swift */,
+				B10000000000000000000022 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000C /* Resources */ = {
+			isa = PBXGroup;
+			children = ( B10000000000000000000023 /* Assets.xcassets */, );
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10000000000000000000001 /* Hesabatii */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000004 /* Build configuration list for PBXNativeTarget "Hesabatii" */;
+			buildPhases = (
+				F10000000000000000000002 /* Sources */,
+				D10000000000000000000001 /* Frameworks */,
+				F10000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hesabatii;
+			productName = Hesabatii;
+			productReference = C10000000000000000000001 /* Hesabatii.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F10000000000000000000005 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F10000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F10000000000000000000006 /* Build configuration list for PBXProject "Hesabatii" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ar,
+				Base,
+				en,
+			);
+			mainGroup = E10000000000000000000001;
+			productRefGroup = E10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10000000000000000000001 /* Hesabatii */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F10000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000023 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* HesabatiiApp.swift in Sources */,
+				A10000000000000000000002 /* AppTheme.swift in Sources */,
+				A10000000000000000000003 /* TransactionType.swift in Sources */,
+				A10000000000000000000004 /* Category.swift in Sources */,
+				A10000000000000000000005 /* Transaction.swift in Sources */,
+				A10000000000000000000006 /* User.swift in Sources */,
+				A10000000000000000000007 /* PersistenceController.swift in Sources */,
+				A10000000000000000000008 /* Hesabatii.xcdatamodeld in Sources */,
+				A10000000000000000000009 /* MockDataService.swift in Sources */,
+				A1000000000000000000000A /* DataStore.swift in Sources */,
+				A1000000000000000000000B /* Formatters.swift in Sources */,
+				A1000000000000000000000C /* AuthViewModel.swift in Sources */,
+				A1000000000000000000000D /* TransactionViewModel.swift in Sources */,
+				A1000000000000000000000E /* ReportsViewModel.swift in Sources */,
+				A1000000000000000000000F /* SettingsViewModel.swift in Sources */,
+				A10000000000000000000010 /* CategoriesViewModel.swift in Sources */,
+				A10000000000000000000011 /* PrimaryButton.swift in Sources */,
+				A10000000000000000000012 /* AppTextField.swift in Sources */,
+				A10000000000000000000013 /* ScreenHeader.swift in Sources */,
+				A10000000000000000000014 /* BalanceCardView.swift in Sources */,
+				A10000000000000000000015 /* SummaryCardView.swift in Sources */,
+				A10000000000000000000016 /* TransactionRowView.swift in Sources */,
+				A10000000000000000000017 /* FormRowView.swift in Sources */,
+				A10000000000000000000018 /* TypeSegmentControl.swift in Sources */,
+				A10000000000000000000019 /* CustomTabBar.swift in Sources */,
+				A1000000000000000000001A /* RootView.swift in Sources */,
+				A1000000000000000000001B /* LoginView.swift in Sources */,
+				A1000000000000000000001C /* MainTabContainer.swift in Sources */,
+				A1000000000000000000001D /* HomeView.swift in Sources */,
+				A1000000000000000000001E /* AddTransactionView.swift in Sources */,
+				A1000000000000000000001F /* HistoryView.swift in Sources */,
+				A10000000000000000000020 /* ReportsView.swift in Sources */,
+				A10000000000000000000021 /* CategoriesView.swift in Sources */,
+				A10000000000000000000022 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G10000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G10000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		G10000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hesabatii/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hesabatii.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		G10000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Hesabatii/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hesabatii.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000004 /* Build configuration list for PBXNativeTarget "Hesabatii" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10000000000000000000003 /* Debug */,
+				G10000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000006 /* Build configuration list for PBXProject "Hesabatii" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G10000000000000000000001 /* Debug */,
+				G10000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		B10000000000000000000008 /* Hesabatii.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				H10000000000000000000001 /* Hesabatii.xcdatamodel */,
+			);
+			currentVersion = H10000000000000000000001 /* Hesabatii.xcdatamodel */;
+			path = Hesabatii.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+		H10000000000000000000001 /* Hesabatii.xcdatamodel */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.xcdatamodel;
+			path = Hesabatii.xcdatamodel;
+			sourceTree = "<group>";
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = F10000000000000000000005 /* Project object */;
+}
